@@ -1,0 +1,13 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
+*.png binary
+*.jpg binary
+*.glb binary
+*.zip binary
+*.pdf binary
+*.xlsx binary
+
+# 保留交付包的原始字节。R01 对 btg.py 和 parameters.json 执行 SHA-256 校验。
+projects/btg-01/src/** -text

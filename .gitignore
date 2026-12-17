@@ -1,0 +1,24 @@
+# 个人资料、凭据与本地配置
+private/
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+*.pem
+
+# 开发环境、缓存和系统文件
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.blend1
+
+# 发布附件与本地重建结果
+/release-assets/
+/projects/btg-01/out/

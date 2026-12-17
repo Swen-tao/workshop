@@ -1,0 +1,55 @@
+{
+  "revision": "R01",
+  "units": "mm",
+  "spec": {
+    "work_width": 600,
+    "work_length": 600,
+    "processing_height": 1200,
+    "belt_width": 50,
+    "belt_perimeter": 1200,
+    "belt_motor_kW": 1.5,
+    "rotary_motor_kW": 0.75,
+    "rotary_m_per_min": [
+      2,
+      10
+    ],
+    "control_voltage_V": 24,
+    "cabinet_color": "RAL7035",
+    "cabinet_ip_target": "IP54",
+    "max_noise_dBA": 75
+  },
+  "belt": {
+    "thickness": 2,
+    "drive_diameter": 120,
+    "contact_diameter": 180,
+    "tension_diameter": 70,
+    "drive_x": -315,
+    "tension_x": -170,
+    "tension_z_range": [
+      150,
+      188
+    ]
+  },
+  "layout": {
+    "base_left": -1580,
+    "base_right": 1260,
+    "half_depth": 760,
+    "deck_z": 250,
+    "post_top": 2370,
+    "fixture_z": 650,
+    "table_diameter": 740,
+    "platen": 590
+  },
+  "pose": {
+    "z": 1200,
+    "y": 0,
+    "x_retract": 0,
+    "index_deg": 0
+  },
+  "travel_study": {
+    "retract_max": 188,
+    "y_half": 275,
+    "z_low": 650,
+    "z_high": 1850
+  }
+}
